@@ -70,7 +70,11 @@
       [~ ~]             [~[(pine ~ which)] 0/sub]
       [~ ~ [* %& * *]]  [~[(pine `+(aeon.u.u.flow) which)] 0/sub]
     ==
-  ++  quit  (corl (lead %0) ~(del by sub))   ::  Unsub from [ship dude path].
+  ++  quit                                   ::  Unsub from [ship dude path].
+    |=  which=[ship dude paths]
+    ^-  subs
+    :-  %0
+    (~(del by sub) which)
   ++  read                                   ::  See current subscribed states.
     ^-  (map [ship dude paths] [stale=? fail=? =rock:lake])
     %-  malt  %+  murn  ~(tap by sub)
